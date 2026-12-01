@@ -63,8 +63,8 @@ requirements:
     - libprotobuf
   run:
     - python
-    - polars ==2.1.0
-    - polars-runtime-64 ==2.1.0
+    - polars ==2.2.0
+    - polars-runtime-64 ==2.2.0
     - cloudpickle
     - typing_extensions >=4.5
 
