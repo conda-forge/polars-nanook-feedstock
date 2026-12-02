@@ -1,5 +1,5 @@
 context:
-  version: 0.13.0
+  version: "0.14.0"
 
 package:
   name: polars-nanook
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/polars-nanook/polars_nanook-${{ version }}.tar.gz
-  sha256: 45b3a4ee8d273728b69cc9317dc2f280362f78063e3c8b037770422f9b475f1d
+  sha256: 5026d7ba6281ef6a59f7a0ab54788c253ddfe74fe16bcf0e50f72dba257df6bb
 
 build:
   number: 0
@@ -63,8 +63,8 @@ requirements:
     - libprotobuf
   run:
     - python
-    - polars ==2.1.0
-    - polars-runtime-64 ==2.1.0
+    - polars ==2.2.0
+    - polars-runtime-64 ==2.2.0
     - cloudpickle
     - typing_extensions >=4.5
 
