@@ -1,5 +1,5 @@
 context:
-  version: "0.14.1"
+  version: "0.14.2"
 
 package:
   name: polars-nanook
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/polars-nanook/polars_nanook-${{ version }}.tar.gz
-  sha256: 198dadd67dd0c6f52b22fa36e410af442e770a7e74ad07460fa85a1b14c76f40
+  sha256: ecce79bc0bd1bd4c3d2c561a18bcf4e3dfa1f506f7bec94945465a5b10583a0b
 
 build:
   number: 0
